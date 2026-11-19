@@ -47,7 +47,7 @@ public class EnemyAI : MonoBehaviour
             ChaseTarget();
         }
 
-        if(distanceToTarget >= nma.stoppingDistance)
+        if(distanceToTarget < nma.stoppingDistance)
         {
             AttackTarget();
         }
