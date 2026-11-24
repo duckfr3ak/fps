@@ -13,7 +13,7 @@ public class EnemyAI : MonoBehaviour
 
     NavMeshAgent nma;
 
-    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,7 +26,7 @@ public class EnemyAI : MonoBehaviour
 
         distanceToTarget = Vector3.Distance(target.position, transform.position);
 
-        if(isProvoked)
+        if (isProvoked)
         {
             EngageTarget();
         }
@@ -34,20 +34,20 @@ public class EnemyAI : MonoBehaviour
         else if (distanceToTarget <= chaseRange)
         {
             isProvoked = true;
-      
+
         }
 
-      
+
     }
 
     private void EngageTarget()
     {
-        if(distanceToTarget >= nma.stoppingDistance)
+        if (distanceToTarget >= nma.stoppingDistance)
         {
             ChaseTarget();
         }
 
-        if(distanceToTarget < nma.stoppingDistance)
+        if (distanceToTarget < nma.stoppingDistance)
         {
             AttackTarget();
         }
@@ -57,16 +57,16 @@ public class EnemyAI : MonoBehaviour
 
     private void ChaseTarget()
     {
-        GetComponent<Animator>().SetBool("attack", false);
+        GetComponentInChildren<Animator>().SetBool("attack", false);
 
-        GetComponent<Animator>().SetTrigger("run");
+        GetComponentInChildren<Animator>().SetTrigger("run");
 
         nma.SetDestination(target.position);
     }
-   
+
     private void AttackTarget()
     {
-        GetComponent<Animator>().SetBool("attack", true);
+        GetComponentInChildren<Animator>().SetBool("attack", true);
         //print(name + " is attacking " + target.name);
     }
 
@@ -80,3 +80,4 @@ public class EnemyAI : MonoBehaviour
 
 
 }
+
