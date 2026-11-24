@@ -8,6 +8,7 @@ public class EnemyHealth : MonoBehaviour
 
     // True once the enemy has died. Other scripts check it through IsDead().
     bool isDead = false;
+
     // The enemy's collider, which gets turned off when the enemy dies.
     Collider enemyColl;
 
@@ -41,6 +42,15 @@ public class EnemyHealth : MonoBehaviour
 
     private void Die()
     {
+        if(isDead)
+        {
+            return; 
+        }
+
+        isDead = true;
+
+        enemyColl.enabled = false;
+
         GetComponent<Animator>().SetTrigger("die");
     }
    
