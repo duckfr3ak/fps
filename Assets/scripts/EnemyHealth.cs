@@ -16,7 +16,9 @@ public class EnemyHealth : MonoBehaviour
     void Awake()
     {
         // Grab the collider on this same GameObject.
-        enemyColl = GetComponent<Collider>();
+        enemyColl = GetComponent<Collider>(); 
+
+     
     }
 
     // Lets other scripts ask whether the enemy is dead.
