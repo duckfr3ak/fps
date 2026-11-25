@@ -649,6 +649,9 @@ MonoBehaviour:
   ammoType: 0
   ammo: {fileID: 0}
   damage: 30
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 0}
+  hitEffectLifetime: 0.1
 --- !u!4 &4147309279103467137 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a83ed734c35ab3b439f23cff531f1048, type: 3}

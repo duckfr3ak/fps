@@ -35,8 +35,8 @@ public class EnemyHealth : MonoBehaviour
 
         if(hitPoints <= damage)
         {
-            //Destroy(gameObject);
-            //print("ur dead");
+            Destroy(gameObject);
+            print("youre dead");
             Die();
         }
     }
